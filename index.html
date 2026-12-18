@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CertificateChain - Platform verifikasi sertifikat digital berbasis blockchain.">
+    <title>CertificateChain | Digital Verification</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand">
+                <div class="brand-logo">C</div>
+                <span>Certificate<span class="accent">Chain</span></span>
+            </a>
+
+            <nav>
+                <a href="#home">Beranda</a>
+                <a href="#verify">Verifikasi</a>
+                <a href="#about">Tentang</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="network-status">
+                    <span class="status-dot"></span>
+                    Sepolia
+                </div>
+
+                <button id="connectWallet" class="wallet-button">
+                    <span>◈</span> Connect Wallet
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="home">
+            <div class="hero-content">
+                <div class="eyebrow">
+                    <span>✦</span> BLOCKCHAIN POWERED PLATFORM
+                </div>
+
+                <h1>
+                    Verify Your<br>
+                    <span>Digital Certificate.</span>
+                </h1>
+
+                <p>
+                    Platform verifikasi sertifikat digital berbasis
+                    blockchain. Pastikan keaslian sertifikat dengan
+                    proses yang transparan, aman, dan terpercaya.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#verify" class="primary-button">
+                        Mulai Verifikasi <span>→</span>
+                    </a>
+                    <a href="#about" class="secondary-button">
+                        Pelajari Sistem
+                    </a>
+                </div>
+
+                <div class="trust-note">
+                    <span>✓</span> Transparent · Secure · Decentralized
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="certificate-preview">
+                    <div class="certificate-header">
+                        <span>CERTIFICATECHAIN</span>
+                        <span class="verified-pill">✓ VERIFIED</span>
+                    </div>
+
+                    <div class="certificate-emblem">✧</div>
+
+                    <div class="certificate-caption">CERTIFICATE OF</div>
+                    <h2>Achievement</h2>
+                    <p>Digitally secured by blockchain technology</p>
+
+                    <div class="certificate-divider"></div>
+
+                    <div class="certificate-footer">
+                        <span>BLOCKCHAIN AUTHENTICATED</span>
+                        <span>2026</span>
+                    </div>
+                </div>
+
+                <div class="floating-card">
+                    <span class="floating-icon">◈</span>
+                    <div>
+                        <strong>Blockchain Secured</strong>
+                        <small>Sepolia Test Network</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats container">
+            <div class="stat-card">
+                <div class="stat-icon">◈</div>
+                <div>
+                    <span>Blockchain Network</span>
+                    <strong>Sepolia Testnet</strong>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">▤</div>
+                <div>
+                    <span>Total Certificates</span>
+                    <strong id="totalCertificates">Memuat...</strong>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✓</div>
+                <div>
+                    <span>Wallet Status</span>
+                    <strong id="walletStatus">Not Connected</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- VERIFICATION -->
+        <section class="verification-section container" id="verify">
+            <div class="section-heading">
+                <span class="section-label">CERTIFICATE VERIFICATION</span>
+                <h2>Verify Your Certificate</h2>
+                <p>Masukkan ID sertifikat untuk memeriksa keasliannya melalui blockchain.</p>
+            </div>
+
+            <div class="verification-card">
+                <div class="verification-icon">⌕</div>
+
+                <label for="certificateId">Certificate ID</label>
+
+                <div class="input-wrapper">
+                    <input
+                        type="number"
+                        id="certificateId"
+                        min="1"
+                        placeholder="Masukkan ID sertifikat, contoh: 1"
+                    >
+                </div>
+
+                <button id="verifyButton" class="verify-button">
+                    Verify Certificate <span>→</span>
+                </button>
+
+                <div id="result" class="result"></div>
+
+                <div class="verification-note">
+                    <span>♢</span>
+                    Informasi diperiksa langsung melalui Smart Contract.
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section container" id="about">
+            <div>
+                <span class="section-label">ABOUT CERTIFICATECHAIN</span>
+                <h2>Trust Through<br><span>Blockchain Technology.</span></h2>
+            </div>
+
+            <p>
+                CertificateChain merupakan aplikasi terdesentralisasi
+                (DApp) yang memanfaatkan teknologi blockchain untuk
+                membantu verifikasi sertifikat digital. Data sertifikat
+                dicatat melalui Smart Contract dan dokumennya dapat
+                diakses menggunakan teknologi IPFS.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-inner">
+            <a href="#home" class="brand">
+                <div class="brand-logo">C</div>
+                <span>Certificate<span class="accent">Chain</span></span>
+            </a>
+
+            <p>© 2026 CertificateChain. Digital Certificate Verification.</p>
+        </div>
+    </footer>
+
+    <!-- LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6/dist/ethers.umd.min.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
